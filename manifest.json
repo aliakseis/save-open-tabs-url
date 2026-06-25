@@ -1,0 +1,11 @@
+{
+  "name": "Save Tabs by Domain (ZIP)",
+  "description": "Saves all open tabs grouped by domain into a single ZIP archive.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["tabs", "windows", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
